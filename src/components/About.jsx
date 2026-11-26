@@ -47,7 +47,7 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        Full-stack developer with 1.3+ years of experience building production-grade web applications using React, Next.js, Node.js, TypeScript, and PostgreSQL. Passionate about creating scalable products, solving real-world problems, and delivering clean, high-performance user experiences.
+        Full-stack developer with 2 years of experience building production-grade web applications using React, Next.js, Node.js, TypeScript, and PostgreSQL. Passionate about creating scalable products, solving real-world problems, and delivering clean, high-performance user experiences.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
